@@ -4,6 +4,9 @@
   <style>
     .explore { rx: 31vh; ry: 31vh; }
     .still { display: none; }
+    @media (min-width: 768px) {
+      circle { r: 6.5px; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .moving { display: none; }
       .still { display: inline; }
