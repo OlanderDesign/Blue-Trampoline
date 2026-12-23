@@ -412,6 +412,22 @@ p {
   text-decoration: none;
 }
 
+@media (min-width: 992px) {
+  .hero-copy {
+    position: relative;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .hero-contact {
+    position: absolute;
+    right: calc(var(--bs-gutter-x) / 2);
+    bottom: 3rem;
+  }
+}
+
 
 /* ---------- Focus points ---------- */
 
