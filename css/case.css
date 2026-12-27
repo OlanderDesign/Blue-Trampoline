@@ -1,0 +1,10 @@
+/* CASE STORIES */
+
+/* Blokjustering og automatisk orddeling */
+
+.case-text p {
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
