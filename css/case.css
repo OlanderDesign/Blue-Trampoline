@@ -1,5 +1,13 @@
 /* CASE STORIES */
 
+/* Maksimal artikelbredde */
+
+.case-article {
+  width: 100%;
+  max-width: 45rem;
+  margin-inline: auto;
+}
+
 /* Blokjustering og automatisk orddeling */
 
 .case-text p {
