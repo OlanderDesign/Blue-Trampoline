@@ -185,21 +185,39 @@
   </section>
   
 
-  
+  <!-- CASES PREVIEW -->
+
   <section class="insights-preview">
     <div class="container">
 
       <div class="insights-header">
-        <h2>INSIGHTS</h2>
-        <a href="insights/">Se alle insights →</a>
+
+        <h2>CASES</h2>
+
+        <div class="d-flex align-items-center gap-3">
+
+          <button id="casesCarouselToggle"
+                  type="button"
+                  class="btn btn-link p-0 link-brand"
+                  aria-label="Sæt casehjulet på pause"
+                  hidden>
+            <i class="bi bi-pause-fill"></i>
+          </button>
+
+          <a href="/cases/">Se alle cases →</a>
+
+        </div>
+
       </div>
 
-      <div id="insightsCarousel" class="insights-carousel">
-        <!-- Artikler hentes automatisk fra insights.json -->
+      <div id="casesCarousel"
+           class="insights-carousel"
+           aria-label="Casehistorier">
       </div>
 
     </div>
   </section>
+
   
 
 </main>
