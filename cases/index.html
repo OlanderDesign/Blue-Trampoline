@@ -52,8 +52,9 @@ title: Cases
         <li class="nav-item">
           <a class="nav-link" href="/insights/">Insights</a>
         </li>
+
         <li class="nav-item">
-          <a class="nav-link" href="/about/" aria-current="page">About</a>
+          <a class="nav-link" href="/about/">About</a>
         </li>
 
       </ul>
@@ -88,6 +89,14 @@ title: Cases
             <a class="insight-card d-block"
                href="{{ item.url | relative_url }}">
 
+              <!-- CASE TITLE -->
+
+              <h3 class="text-uppercase mb-3">
+                {{ item.title }}<span class="red">.</span>
+              </h3>
+
+              <!-- CASE IMAGE -->
+
               {% assign case_dir = item.url | remove: "index.html" %}
               {% assign case_name = case_dir | split: "/" | last %}
 
@@ -108,6 +117,8 @@ title: Cases
 
               {% endfor %}
 
+              <!-- CASE CONTENT -->
+
               <div class="insight-card-content">
 
                 <p class="mb-2">
@@ -121,10 +132,6 @@ title: Cases
                     · Igangværende
                   {% endif %}
                 </p>
-
-                <h3>
-                  {{ item.title }}<span class="red">.</span>
-                </h3>
 
                 <p>{{ item.intro }}</p>
 
